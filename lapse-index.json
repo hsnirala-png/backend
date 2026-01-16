@@ -1,0 +1,144 @@
+{
+  "lastIndexedBlock": 113936849,
+  "sponsors": {
+    "0xc3d8712d255751fb66f8a5dd52056736d8b58a78": "0x30d6e2829688e680745af316bfd54df33142778d",
+    "0xbcd6390b049da4b2fbc42e98f86a6b90e201f481": "0xc3d8712d255751fb66f8a5dd52056736d8b58a78"
+  },
+  "directs": {
+    "0x30d6e2829688e680745af316bfd54df33142778d": [
+      "0xc3d8712d255751fb66f8a5dd52056736d8b58a78"
+    ],
+    "0xc3d8712d255751fb66f8a5dd52056736d8b58a78": [
+      "0xbcd6390b049da4b2fbc42e98f86a6b90e201f481"
+    ]
+  },
+  "users": {
+    "0x30d6e2829688e680745af316bfd54df33142778d": {
+      "totalDeposits": "0",
+      "queuePaid": "0",
+      "onchainWorking": "0",
+      "onchainQueue": "0",
+      "offchainWorking": "0",
+      "workingByLevel": [
+        "4000000000000000000",
+        "2000000000000000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "latestLapse": null
+    },
+    "0xc3d8712d255751fb66f8a5dd52056736d8b58a78": {
+      "totalDeposits": "10000000000000000000",
+      "queuePaid": "1000000000000000000",
+      "onchainWorking": "0",
+      "onchainQueue": "0",
+      "offchainWorking": "0",
+      "workingByLevel": [
+        "4000000000000000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "latestLapse": null
+    },
+    "0x0000000000000000000000000000000000000000": {
+      "totalDeposits": "0",
+      "queuePaid": "0",
+      "onchainWorking": "0",
+      "onchainQueue": "11500000000000000000",
+      "offchainWorking": "0",
+      "workingByLevel": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "latestLapse": null
+    },
+    "0xbcd6390b049da4b2fbc42e98f86a6b90e201f481": {
+      "totalDeposits": "10000000000000000000",
+      "queuePaid": "1500000000000000000",
+      "onchainWorking": "0",
+      "onchainQueue": "0",
+      "offchainWorking": "0",
+      "workingByLevel": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "latestLapse": null
+    }
+  },
+  "teamBackfilled": true,
+  "directDeposits": {
+    "0xbcd6390b049da4b2fbc42e98f86a6b90e201f481": {
+      "value": "0",
+      "updatedAt": 1767275866388
+    }
+  }
+}
